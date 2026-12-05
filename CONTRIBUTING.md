@@ -64,4 +64,4 @@ npm run build --prefix frontend
 
 VibhavGPT is licensed under the GNU Affero General Public License, version 3 only (AGPL-3.0-only); see [LICENSE](LICENSE). By submitting a contribution, you agree that it is licensed under the same terms and that you have the right to submit it.
 
-The names and logos of VibhavGPT and Pansophy are trademarks of Pansophy LLC and are not covered by the license.
+The VibhavGPT name and logo are outside the scope of the software license.
