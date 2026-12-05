@@ -79,4 +79,4 @@ Copyright (C) 2026 Pansophy LLC
 
 VibhavGPT is licensed under the GNU Affero General Public License, version 3 only (AGPL-3.0-only). See [LICENSE](LICENSE) for the full text. The source code is published at [github.com/Shourya-Thoota/vibhavgpt](https://github.com/Shourya-Thoota/vibhavgpt).
 
-VibhavGPT and Pansophy are trademarks of Pansophy LLC. The names and logos are not covered by the license, so you may not use them to name or promote a modified version.
+The VibhavGPT name and logo are outside the scope of the software license.
