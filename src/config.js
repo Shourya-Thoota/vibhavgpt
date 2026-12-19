@@ -97,7 +97,7 @@ export const config = {
   moderationApiKey: process.env.MODERATION_API_KEY,
   moderationModel: env("MODERATION_MODEL"),
   emailFrom:
-    process.env.EMAIL_FROM?.trim() || "VibhavGPT Support <support@pansophy.com>",
+    process.env.EMAIL_FROM?.trim() || "VibhavGPT Support <support@vibhavgpt.com>",
   stripeSecretKey: process.env.STRIPE_SECRET_KEY,
   stripeWebhookSecret: process.env.STRIPE_WEBHOOK_SECRET,
   stripeMaxPriceId: process.env.STRIPE_PRICE_ID_MAX?.trim() || null,

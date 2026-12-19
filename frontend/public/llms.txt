@@ -3,7 +3,7 @@
 > VibhavGPT is an AI workspace for chat, image creation, and study.
 
 Vibhav Thoota is the creator and founder of VibhavGPT.
-VibhavGPT is operated by Pansophy LLC, founded by Vibhav Thoota. Contact: support@pansophy.com.
+VibhavGPT was created by Vibhav Thoota. Contact: support@vibhavgpt.com.
 Public pages include readable HTML without requiring JavaScript. All search
 and AI crawlers are allowed by robots.txt; the sitemap lists canonical pages.
 

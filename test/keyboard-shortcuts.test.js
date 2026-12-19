@@ -115,7 +115,7 @@ test("Windows: the jump list and menus use the same three paths, and the menu on
 });
 
 test("Android: both apps declare the three launcher shortcuts for their own activity, with labels and icons", () => {
-  for (const [dir, pkg] of [["mobile-capacitor", "com.pansophy.vibhavgpt"], ["mobile-capacitor-direct", "com.pansophy.vibhavgpt.direct"]]) {
+  for (const [dir, pkg] of [["mobile-capacitor", "com.vibhavgpt.app"], ["mobile-capacitor-direct", "com.vibhavgpt.app.direct"]]) {
     const res = `${dir}/android/app/src/main/res`;
     const xml = read(`${res}/xml-v25/shortcuts.xml`);
     const shortcuts = [...xml.matchAll(/android:shortcutId="([^"]+)"[\s\S]*?android:icon="@drawable\/([^"]+)"[\s\S]*?android:targetPackage="([^"]+)"[\s\S]*?android:targetClass="([^"]+)"[\s\S]*?android:data="([^"]+)"/g)];

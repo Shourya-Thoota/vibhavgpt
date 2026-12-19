@@ -30,7 +30,7 @@ export function siteFooterInner() {
   const links = FOOTER_LINKS.map((link) => `<li><a href="${link.href}"${link.external ? ` ${EXTERNAL} aria-label="${escape(newTab(link.label))}"` : ""}>${escape(link.label)}</a></li>`).join("");
   const social = FOOTER_SOCIAL.map((link) => `<li><a href="${link.href}" ${EXTERNAL} aria-label="${escape(newTab(`VibhavGPT on ${link.label}, ${link.handle}`))}">${FOOTER_ICONS[link.id]}<span>${escape(link.label)}</span></a></li>`).join("");
   return [
-    `<div class="site-footer__brand"><a class="site-footer__mark" href="/home"><img src="/brand/vibhavgpt-icon-64.png" alt="" width="24" height="24" /><span>VibhavGPT</span></a><p>Operated by Pansophy LLC.</p><a class="site-footer__support" href="mailto:support@pansophy.com">support@pansophy.com</a></div>`,
+    `<div class="site-footer__brand"><a class="site-footer__mark" href="/home"><img src="/brand/vibhavgpt-icon-64.png" alt="" width="24" height="24" /><span>VibhavGPT</span></a><a class="site-footer__support" href="mailto:support@vibhavgpt.com">support@vibhavgpt.com</a></div>`,
     `<nav class="site-footer__links" aria-label="Site"><ul>${links}</ul></nav>`,
     `<nav class="site-footer__social" aria-label="VibhavGPT on social media"><ul>${social}</ul></nav>`,
     `<p class="site-footer__credit">Made by Vibhav Thoota</p>`,

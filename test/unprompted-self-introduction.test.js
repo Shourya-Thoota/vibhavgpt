@@ -120,7 +120,7 @@ test("A8. Internal identity context is preserved (not deleted entirely)", () => 
   for (const tier of ["lumen", "nova", "nebula", "vesper"]) {
     const prompt = buildIdentitySystemPrompt(tier);
     assert.ok(
-      prompt.includes("You are VibhavGPT, a Pansophy LLC product, created by Vibhav Thoota and operated by Pansophy LLC."),
+      prompt.includes("You are VibhavGPT, created by Vibhav Thoota."),
       `Tier '${tier}' must retain canonical product and creator identity`
     );
     assert.ok(
@@ -199,7 +199,7 @@ test("B4. Explicit identity questions: appropriate branded answer is instructed"
   );
 
   // Behavioral contract check for explicit question
-  const validIdentityAnswer = "I'm VibhavGPT Lumen, created by Vibhav Thoota and operated by Pansophy LLC.";
+  const validIdentityAnswer = "I'm VibhavGPT Lumen, created by Vibhav Thoota.";
   assert.match(validIdentityAnswer, /VibhavGPT/);
   assert.match(validIdentityAnswer, /Vibhav Thoota/);
 });

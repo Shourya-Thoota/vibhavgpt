@@ -93,7 +93,7 @@ test("Connectors: token connection, retrieval, and revocation lifecycle", async 
 test("Human-in-the-Loop: exact-action approvals with cryptographic payload hash and idempotency", async () => {
   const userId = "usr_hitl_test";
   const payload = {
-    repo: "pansophy/vibhavgpt",
+    repo: "example/vibhavgpt",
     branch: "main",
     path: "README.md",
     content: "# Updated README",
@@ -107,7 +107,7 @@ test("Human-in-the-Loop: exact-action approvals with cryptographic payload hash 
   const pending = await createPendingAction({
     userId,
     toolName: "stage_commit_edit",
-    actionDescription: "Stage commit to pansophy/vibhavgpt:main (README.md)",
+    actionDescription: "Stage commit to example/vibhavgpt:main (README.md)",
     payload,
   });
 

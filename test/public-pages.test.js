@@ -35,7 +35,7 @@ test("structured data names the operator, website, matching breadcrumbs and visi
     const data = pageStructuredData(path);
     assert.equal(data["@context"], "https://schema.org");
     const get = (type) => data["@graph"].find(item => item["@type"] === type);
-    assert.equal(get("Organization").name, "Pansophy LLC");
+    assert.equal(get("Organization").name, "VibhavGPT");
     const founder = get("Organization").founder;
     assert.deepEqual(founder, { "@type": "Person", "@id": `${SITE_ORIGIN}/#founder`, name: "Vibhav Thoota", jobTitle: "Founder" });
     assert.equal(get("WebSite").creator["@id"], founder["@id"]);
@@ -55,7 +55,7 @@ test("structured data names the operator, website, matching breadcrumbs and visi
 });
 
 test("deletion confirmation and static page include the cancellation responsibility notice", () => {
-  assert.equal(DELETION_PLAN_NOTICE, "Cancel your plan before deleting your account. Deletion is blocked while a web plan is active. Pansophy LLC is not responsible for subscriptions that were not canceled.");
+  assert.equal(DELETION_PLAN_NOTICE, "Cancel your plan before deleting your account. Deletion is blocked while a web plan is active. VibhavGPT is not responsible for subscriptions that were not canceled.");
   const app = readFileSync(new URL("../frontend/src/App.jsx", import.meta.url), "utf8");
   assert.match(app, /title="Delete your account\?"[\s\S]*?description=\{`[^`]*\$\{DELETION_PLAN_NOTICE\}/);
   const page = readFileSync(new URL("../frontend/public/account-deletion.html", import.meta.url), "utf8");
