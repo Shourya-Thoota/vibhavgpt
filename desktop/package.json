@@ -25,7 +25,7 @@
     "wait-on": "^9.5.1"
   },
   "build": {
-    "appId": "com.vibhavgpt.desktop",
+    "appId": "com.pansophy.vibhavgpt.desktop",
     "productName": "VibhavGPT",
     "copyright": "VibhavGPT",
     "directories": {

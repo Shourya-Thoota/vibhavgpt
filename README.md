@@ -75,7 +75,7 @@ npm run build --prefix frontend
 
 ## 📜 License
 
-Copyright (C) 2026 Vibhav Thoota
+Copyright © 2026 VibhavGPT
 
 VibhavGPT is licensed under the GNU Affero General Public License, version 3 only (AGPL-3.0-only). See [LICENSE](LICENSE) for the full text. The source code is published at [github.com/Shourya-Thoota/vibhavgpt](https://github.com/Shourya-Thoota/vibhavgpt).
 

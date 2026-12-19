@@ -2,8 +2,8 @@
 <resources>
     <string name="app_name">VibhavGPT</string>
     <string name="title_activity_main">VibhavGPT</string>
-    <string name="package_name">com.vibhavgpt.app</string>
-    <string name="custom_url_scheme">com.vibhavgpt.app</string>
+    <string name="package_name">com.pansophy.vibhavgpt</string>
+    <string name="custom_url_scheme">com.pansophy.vibhavgpt</string>
     <string name="shortcut_new_chat_short">Chat</string>
     <string name="shortcut_new_chat_long">New Chat</string>
     <string name="shortcut_new_image_short">Image</string>

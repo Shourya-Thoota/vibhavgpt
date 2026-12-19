@@ -1,10 +1,10 @@
 apply plugin: 'com.android.application'
 
 android {
-    namespace = "com.vibhavgpt.app.direct"
+    namespace = "com.pansophy.vibhavgpt.direct"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.vibhavgpt.app.direct"
+        applicationId "com.pansophy.vibhavgpt.direct"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 5
