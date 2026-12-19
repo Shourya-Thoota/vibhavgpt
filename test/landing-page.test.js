@@ -37,7 +37,7 @@ test("the homepage says what the product does, plainly, with truthful approved c
 test("every call to action leads to an existing destination", () => {
   const hrefs = [...body.matchAll(/href="([^"]+)"/g)].map((match) => match[1]).filter((href) => !href.startsWith("data:"));
   // The shared footer's profile links and support address (site-footer.js; test/social-links.test.js checks them).
-  const social = new Set(["https://www.youtube.com/@vibhavthoota", "https://www.instagram.com/vibhavgpt.ai/", "https://x.com/VibhavGPT", "https://bsky.app/profile/vibhavgpt.bsky.social", "https://www.reddit.com/user/Cool-Issue-2311/", "https://www.threads.net/@vibhavgpt.ai", "https://github.com/Shourya-Thoota", "mailto:support@pansophy.com"]);
+  const social = new Set(["https://www.youtube.com/@vibhavthoota", "https://www.instagram.com/vibhavgpt.ai/", "https://x.com/VibhavGPT", "https://bsky.app/profile/vibhavgpt.bsky.social", "https://www.reddit.com/user/Cool-Issue-2311/", "https://www.threads.net/@vibhavgpt.ai", "https://github.com/Shourya-Thoota", "mailto:support@vibhavgpt.com"]);
   for (const href of hrefs) assert.ok(social.has(href) || /^(\/(signup|app|app\/chat|app\/study|home|pricing|apps|guarantee|privacy|terms|account-deletion)|#(main|showcase)|https:\/\/github\.com\/Shourya-Thoota\/vibhavgpt)$/.test(href), `unexpected link ${href}`);
   for (const id of ["showcase", "main"]) assert.match(body, new RegExp(`id="${id}"`), `anchor #${id} exists`);
   for (const id of ["plans", "features", "privacy"]) assert.doesNotMatch(body, new RegExp(`id="${id}"|href="#${id}"`), `no leftover #${id}`);

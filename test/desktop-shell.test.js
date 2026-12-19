@@ -255,7 +255,7 @@ test("the desktop build stays out of the API's install and packages the preload"
   assert.ok(desktop.dependencies["electron-window-state"], "packaged with the app");
   assert.ok(desktop.build.files.includes("preload.js"));
   assert.equal(desktop.build.directories.output, "dist-desktop");
-  assert.equal(desktop.build.appId, "com.pansophy.vibhavgpt.desktop", "same app id, so installs upgrade in place");
+  assert.equal(desktop.build.appId, "com.vibhavgpt.desktop", "same app id, so installs upgrade in place");
   assert.deepEqual(desktop.build.win.target, [{ target: "nsis", arch: ["x64"] }]);
 });
 

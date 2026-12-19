@@ -1,10 +1,10 @@
 # Security policy
 
-VibhavGPT is operated by Pansophy LLC. We take security reports seriously and thank you for helping keep the service and its users safe.
+VibhavGPT. We take security reports seriously and thank you for helping keep the service and its users safe.
 
 ## Reporting a vulnerability
 
-Email **security@pansophy.com**. Please do not open a public issue or pull request for a security problem, and do not discuss it publicly until we have had a chance to fix it.
+Email **security@vibhavgpt.com**. Please do not open a public issue or pull request for a security problem, and do not discuss it publicly until we have had a chance to fix it.
 
 A useful report includes:
 

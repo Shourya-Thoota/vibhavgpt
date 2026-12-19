@@ -1,4 +1,4 @@
-package com.pansophy.vibhavgpt;
+package com.vibhavgpt.app;
 
 import com.getcapacitor.BridgeActivity;
 

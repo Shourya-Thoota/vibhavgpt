@@ -2607,7 +2607,7 @@ function Workspace({ user, appearance, onSignOut, onDeleted, onLegal, onUserChan
             if (action === "plans" || action === "restore") go("billing");
             else if (action === "credits" || action === "usage") go("usage");
             else if (action === "storage") go("chat");
-            else if (action === "support") window.location.assign("mailto:support@pansophy.com");
+            else if (action === "support") window.location.assign("mailto:support@vibhavgpt.com");
             else setAccessNotice(null);
           }}
           onDismiss={() => setAccessNotice(null)}
@@ -2616,7 +2616,7 @@ function Workspace({ user, appearance, onSignOut, onDeleted, onLegal, onUserChan
         {modeError && <Banner tone="error">{modeError}</Banner>}
         {upgradeConfirmation === "confirming" && <Banner tone="info" title="Confirming your plan…" help="Your payment went through checkout. We're waiting for the payment provider to confirm the new plan; this page checks every few seconds and updates by itself. If it isn't confirmed within about 20 seconds, you'll see what to do next." />}
         {upgradeConfirmation === "confirmed" && <Banner tone="success" title="Your new plan is ready to use." />}
-        {upgradeConfirmation === "delayed" && <Banner tone="warning" title="Payment still confirming" live="status">Your payment is still being confirmed. Refresh this page in a minute. If your plan has not changed, email support@pansophy.com.</Banner>}
+        {upgradeConfirmation === "delayed" && <Banner tone="warning" title="Payment still confirming" live="status">Your payment is still being confirmed. Refresh this page in a minute. If your plan has not changed, email support@vibhavgpt.com.</Banner>}
         {directUpdate && (
           <Banner
             tone="info"

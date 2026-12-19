@@ -260,7 +260,7 @@ test("Composio extensions: Connect MCP consumer key (ck_...) transport, connecti
                   {
                     id: "github_darken-slad",
                     status: "active",
-                    user_info: { login: "Shourya-Thoota", name: "Pansophy LLC" },
+                    user_info: { login: "Shourya-Thoota", name: "Vibhav Thoota" },
                   },
                 ],
               },
@@ -329,7 +329,7 @@ test("Composio extensions: Connect MCP consumer key (ck_...) transport, connecti
     });
     assert.equal(status.status, "connected");
     assert.equal(status.accountId, "github_darken-slad");
-    assert.equal(status.accountName, "Pansophy LLC");
+    assert.equal(status.accountName, "Vibhav Thoota");
 
     // 3. Multi-execute tool via MCP with slug translation
     const execResult = await executeComposioTool({

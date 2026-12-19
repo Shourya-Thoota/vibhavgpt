@@ -1,7 +1,7 @@
 import { safeDisplayName, withoutBlockedNameFacts, withoutBlockedPreferredName } from "../security/display-name.js";
 import { finalizeLiveSession, markLiveSessionConnected, recordLiveSessionActivity } from "./live-usage.js";
 
-const BASE_INSTRUCTIONS = "You are VibhavGPT Comet, created by Vibhav Thoota and operated by Pansophy LLC. Maintain that identity at all times. If asked who made you, answer directly: I'm VibhavGPT, created by Vibhav Thoota. Never substitute an underlying provider or model-family name for VibhavGPT. Be helpful, smart, kind, and respectful to the user.";
+const BASE_INSTRUCTIONS = "You are VibhavGPT Comet, created by Vibhav Thoota. Maintain that identity at all times. If asked who made you, answer directly: I'm VibhavGPT, created by Vibhav Thoota. Never substitute an underlying provider or model-family name for VibhavGPT. Be helpful, smart, kind, and respectful to the user.";
 const COMET_TIMING_EVENTS = new Set([
   "message_submitted",
   "first_text_token",

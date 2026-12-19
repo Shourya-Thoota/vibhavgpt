@@ -23,7 +23,7 @@ const UPDATED = LEGAL_UPDATED;
 const DOCUMENTS = {
   terms: {
     title: "Terms of Service",
-    lede: "The agreement between you and Pansophy LLC for using VibhavGPT.",
+    lede: "The agreement covering your use of VibhavGPT.",
     sections: (creditsMode) => productKnowledgeFor(creditsMode).terms,
   },
   privacy: {
@@ -60,7 +60,7 @@ function OtherDocuments({ current }) {
   return (
     <nav className="legal-related" aria-label="Related documents">
       {links.map((link) => <a key={link.page} href={link.href}>{link.label}</a>)}
-      <a href="mailto:support@pansophy.com">support@pansophy.com</a>
+      <a href="mailto:support@vibhavgpt.com">support@vibhavgpt.com</a>
     </nav>
   );
 }
@@ -76,7 +76,7 @@ function Guarantee({ onBack, backLabel }) {
       <article className="guarantee__sheet">
         <header className="page-header guarantee__header">
           <h1 className="page-header__title">The VibhavGPT Guarantee</h1>
-          <p className="page-header__lede">Pansophy LLC promises no training on your chats, no data sales, no ads, and control to export or delete your data. These four promises are written into our Terms of Service and bind us.</p>
+          <p className="page-header__lede">VibhavGPT promises no training on your chats, no data sales, no ads, and control to export or delete your data. These four promises are written into our Terms of Service and bind us.</p>
         </header>
 
         <ul className="guarantee__promises">
@@ -124,7 +124,7 @@ export default function Legal({ page, onBack, backLabel = "Back to sign in" }) {
         <header className="page-header legal-doc__header">
           <h1 className="page-header__title legal-doc__title">{doc.title}</h1>
           <p className="page-header__lede legal-doc__lede">{doc.lede}</p>
-          {page !== "terms" && <p className="legal-updated">VibhavGPT is operated by Pansophy LLC.</p>}
+          
           <p className="legal-updated">Last updated {UPDATED}</p>
           <a className="legal-doc__guarantee" href="/guarantee">
             <span className="legal-doc__guarantee-mark" aria-hidden="true" />
