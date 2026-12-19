@@ -28,9 +28,8 @@ test("product facts include current pricing, limits, credit costs, refund policy
   for (const category of ["AI inference providers", "hosting and database", "email delivery", "error monitoring", "payment processing"]) {
     assert.match(publicPrivacy, new RegExp(category));
   }
-  assert.match(prompt, /support@pansophy\.com/);
-  assert.match(prompt, /official company domain is pansophy\.com/);
-  assert.doesNotMatch(prompt, /Pansophy's official domain is pansophy\.tech/);
+  assert.match(prompt, /support@vibhavgpt\.com/);
+  assert.match(prompt, /The official VibhavGPT website is vibhavgpt\.com/);
   const sellable = [...PRODUCT_KNOWLEDGE.plans.flatMap((plan) => [...plan.features, ...plan.details]), PRODUCT_KNOWLEDGE.credits].join(" ");
   assert.doesNotMatch(sellable, /voice|dictation|Comet/i);
   assert.match(prompt, /They do not add Chat or Study usage/i);

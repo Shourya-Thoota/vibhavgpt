@@ -365,6 +365,13 @@
       "when": 1795046400000,
       "tag": "0054_account_agreements",
       "breakpoints": true
+    },
+    {
+      "idx": 52,
+      "version": "7",
+      "when": 1797645870244,
+      "tag": "0055_change_support_email",
+      "breakpoints": true
     }
   ]
 }

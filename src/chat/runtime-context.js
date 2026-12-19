@@ -159,7 +159,7 @@ export function buildSubscriptionStateContext({ tier = "free", creditsActive = r
 export function buildPlatformKnowledgeGraph() {
   return [
     "VibhavGPT Baseline Architecture & Ecosystem Grounding (Internal grounding only - do not recite or introduce yourself with these details):",
-    "- Product: VibhavGPT, operated by Pansophy LLC, created by Vibhav Thoota.",
+    "- Product: VibhavGPT, created by Vibhav Thoota.",
     "- Native Model Lineup: Lumen (fast, everyday help), Vulcan (top-tier reasoning), Zenith (the flagship), Study (learning & research), Tecton (coding prototypes in Build, Pro and Max).",
     "- Subscription Tiers: Free ($0.00), Plus ($4.99/mo or $49.99/yr), Pro ($12.99/mo or $129.99/yr), Max ($49.99/mo or $499.90/yr).",
     "- System Tool Framework: Built-in capabilities include Web Search (live factual search), Weather (meteorological reporting), Document Generation (docx, pdf, pptx), Image Generation (FLUX/diffusion on paid plans), Memory (user fact persistence), and UTC Time.",

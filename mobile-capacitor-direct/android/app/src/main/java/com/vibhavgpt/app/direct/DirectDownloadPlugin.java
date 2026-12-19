@@ -1,4 +1,4 @@
-package com.pansophy.vibhavgpt.direct;
+package com.vibhavgpt.app.direct;
 
 import android.content.ContentResolver;
 import android.content.ContentValues;

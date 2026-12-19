@@ -3,7 +3,7 @@ import { safeDisplayName } from "../security/display-name.js";
 import { logFailure } from "../security/error-log.js";
 
 const APP_URL = "https://vibhavgpt.com";
-const SUPPORT_URL = "mailto:support@pansophy.com";
+const SUPPORT_URL = "mailto:support@vibhavgpt.com";
 const PRIVACY_URL = `${APP_URL}/privacy`;
 const BRAND_LOGO_URL = `${APP_URL}/brand/vibhavgpt-icon-64.png`;
 
@@ -31,8 +31,8 @@ function plainText({ name, otp, copy }) {
     `Hi ${displayName(name)},`, "", copy.lead, "", `Your code: ${otp}`, "",
     "This code expires in 10 minutes. If you did not request this, you can safely ignore this email.",
     "We will never ask for your password by email.", "",
-    `Need help? support@pansophy.com (${SUPPORT_URL})`, `Privacy: ${PRIVACY_URL}`,
-    "Pansophy LLC, 938 Campbell Blvd, 14228", "© 2026 Pansophy LLC",
+    `Need help? support@vibhavgpt.com (${SUPPORT_URL})`, `Privacy: ${PRIVACY_URL}`,
+    "VibhavGPT, 938 Campbell Blvd, 14228", "© 2026 Vibhav Thoota",
   ].join("\n");
 }
 
@@ -58,7 +58,7 @@ export function buildOtpEmail({ name, otp, type }) {
 <tr><td style="padding:34px 32px 30px;"><p style="margin:0 0 12px;font-size:11px;line-height:16px;font-weight:700;letter-spacing:1.4px;color:#2563eb;">${copy.eyebrow}</p><h1 style="margin:0 0 16px;font-family:Georgia,'Times New Roman',serif;font-size:32px;line-height:38px;font-weight:400;color:#25231f;">${safeTitle}</h1><p style="margin:0 0 20px;font-size:16px;line-height:25px;color:#5f5a50;">Hi ${safeName},</p><p style="margin:0 0 24px;font-size:16px;line-height:25px;color:#5f5a50;">${safeLead}</p>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 24px;background:#f5f1e8;border:1px solid #ded6c9;border-radius:10px;"><tr><td align="center" style="padding:18px 16px 17px;"><p style="margin:0 0 7px;font-size:11px;line-height:15px;letter-spacing:1.2px;font-weight:700;color:#756f64;">YOUR SIX-DIGIT CODE</p><p style="margin:0;font-family:Consolas,'SFMono-Regular',Menlo,monospace;font-size:31px;line-height:36px;letter-spacing:7px;font-weight:700;color:#25231f;">${safeOtp}</p></td></tr></table>
 <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 22px;"><tr><td align="center" bgcolor="#2563eb" style="border-radius:8px;"><a href="${safeActionUrl}" style="display:inline-block;padding:13px 20px;font-size:15px;line-height:18px;font-weight:700;color:#ffffff;text-decoration:none;border-radius:8px;">${safeAction}</a></td></tr></table><p style="margin:0;font-size:13px;line-height:20px;color:#756f64;">This code expires in 10 minutes. If you did not request this, you can safely ignore this email.</p></td></tr>
-<tr><td style="padding:22px 32px 26px;background:#faf7f0;border-top:1px solid #e8e1d5;"><p style="margin:0 0 10px;font-size:12px;line-height:18px;color:#756f64;">Please do not reply to this email. Need help? <a href="${SUPPORT_URL}" style="color:#2563eb;text-decoration:underline;">Contact support</a>.</p><p style="margin:0 0 10px;font-size:12px;line-height:18px;color:#756f64;">For your security, we will never ask for your password by email. Read our <a href="${PRIVACY_URL}" style="color:#2563eb;text-decoration:underline;">Privacy Policy</a>.</p><p style="margin:0;font-size:12px;line-height:18px;color:#938b7e;">Pansophy LLC, 938 Campbell Blvd, 14228<br>© 2026 Pansophy LLC</p></td></tr>
+<tr><td style="padding:22px 32px 26px;background:#faf7f0;border-top:1px solid #e8e1d5;"><p style="margin:0 0 10px;font-size:12px;line-height:18px;color:#756f64;">Please do not reply to this email. Need help? <a href="${SUPPORT_URL}" style="color:#2563eb;text-decoration:underline;">Contact support</a>.</p><p style="margin:0 0 10px;font-size:12px;line-height:18px;color:#756f64;">For your security, we will never ask for your password by email. Read our <a href="${PRIVACY_URL}" style="color:#2563eb;text-decoration:underline;">Privacy Policy</a>.</p><p style="margin:0;font-size:12px;line-height:18px;color:#938b7e;">VibhavGPT, 938 Campbell Blvd, 14228<br>© 2026 Vibhav Thoota</p></td></tr>
 </table></td></tr></table></body></html>`,
   };
 }

@@ -40,7 +40,7 @@ export async function verifyPublicBuild(dist) {
     if (path !== "/home") {
       assert.ok(types.includes("BreadcrumbList"));
       assert.doesNotMatch(body, /aria-label="Breadcrumb"|public-breadcrumbs/, `${path}: visible breadcrumb`);
-      assert.match(body, /Pansophy LLC/);
+      assert.match(body, /VibhavGPT/);
     }
     if (page.faq) {
       assert.ok(types.includes("FAQPage"));

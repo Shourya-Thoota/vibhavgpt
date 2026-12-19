@@ -11,8 +11,8 @@
         android:shortcutLongLabel="@string/shortcut_new_chat_long">
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetPackage="com.pansophy.vibhavgpt"
-            android:targetClass="com.pansophy.vibhavgpt.MainActivity"
+            android:targetPackage="com.vibhavgpt.app"
+            android:targetClass="com.vibhavgpt.app.MainActivity"
             android:data="vibhavgpt://open/app/chat" />
     </shortcut>
     <shortcut
@@ -23,8 +23,8 @@
         android:shortcutLongLabel="@string/shortcut_new_image_long">
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetPackage="com.pansophy.vibhavgpt"
-            android:targetClass="com.pansophy.vibhavgpt.MainActivity"
+            android:targetPackage="com.vibhavgpt.app"
+            android:targetClass="com.vibhavgpt.app.MainActivity"
             android:data="vibhavgpt://open/app/image" />
     </shortcut>
     <shortcut
@@ -35,8 +35,8 @@
         android:shortcutLongLabel="@string/shortcut_new_build_long">
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetPackage="com.pansophy.vibhavgpt"
-            android:targetClass="com.pansophy.vibhavgpt.MainActivity"
+            android:targetPackage="com.vibhavgpt.app"
+            android:targetClass="com.vibhavgpt.app.MainActivity"
             android:data="vibhavgpt://open/app/build" />
     </shortcut>
 </shortcuts>

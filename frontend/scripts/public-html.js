@@ -44,6 +44,6 @@ export function updateMetadata(html, path) {
 
 export function detailsHtml(path) {
   const page = PUBLIC_PAGES[path];
-  const faq = `<section class="public-faq" aria-labelledby="public-faq-title"><h2 id="public-faq-title">Questions and answers</h2>${page.faq.map(([q, a]) => `<div><h3>${escapeHtml(q)}</h3><p>${escapeHtml(a)}</p></div>`).join("")}<p class="public-operator">VibhavGPT is operated by Pansophy LLC. <a href="mailto:support@pansophy.com">Contact support</a>.</p></section>`;
+  const faq = `<section class="public-faq" aria-labelledby="public-faq-title"><h2 id="public-faq-title">Questions and answers</h2>${page.faq.map(([q, a]) => `<div><h3>${escapeHtml(q)}</h3><p>${escapeHtml(a)}</p></div>`).join("")}<p class="public-operator">VibhavGPT. <a href="mailto:support@vibhavgpt.com">Contact support</a>.</p></section>`;
   return { faq };
 }

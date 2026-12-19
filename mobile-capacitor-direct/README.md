@@ -1,7 +1,7 @@
 # VibhavGPT direct Android APK
 
 An Android shell that loads the production VibhavGPT web app in a Capacitor
-WebView. This direct-distribution variant uses `com.pansophy.vibhavgpt.direct`
+WebView. This direct-distribution variant uses `com.vibhavgpt.app.direct`
 and web/Stripe billing.
 
 This folder is the source of truth for the native project. Permissions, deep
