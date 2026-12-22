@@ -1,4 +1,5 @@
--- Historical note: the pricing post used to carry the support address from the
--- company that predates this codebase. Earlier migrations now insert the current
--- address directly, so there is nothing left to rewrite here.
-SELECT 1;
+-- The pricing post stored the previous support address in its body; point it at the current one.
+UPDATE "blog_posts"
+SET "content" = replace("content", 'support@pansophy.com', 'support@vibhavgpt.com')
+WHERE "slug" = 'what-vibhavgpt-offers-and-how-pricing-works'
+  AND "content" LIKE '%support@pansophy.com%';
